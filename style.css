@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+}
+.app {
+    display: flex;
+    width: 720px;
+    margin: 30px auto;
+    padding: 15px;
+    background-color: white;
+    border: 5px solid black;
+    border-radius: 10px;
+}
+.sidebar {
+    width: 60px;
+    border: 5px solid black;
+    padding-top: 10px;
+    margin-right: 20px;
+}
+.sidebar button {
+    display: block;
+    width: 40px;
+    height: 40px;
+    margin: 0 auto 15px auto;
+    font-size: 20px;
+    background-color: white;
+    border: 5px solid black;
+    cursor: pointer;
+}
+.sidebar button.active {
+    background-color: black;
+    color: white;
+}
+.top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+.box {
+    border: 5px solid black;
+    padding: 10px;
+}
+#canvas {
+    border: 5px solid black;
+    cursor: crosshair;
+}
